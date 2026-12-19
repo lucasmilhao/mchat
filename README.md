@@ -64,8 +64,8 @@ Pronto! O MChat estará disponível no terminal.
 
 | Comando | Descrição |
 |---|---|
-| `/cls` | Limpa a tela do terminal. |
-| `/clear` | Limpa o histórico da conversa. |
+| `/clear` | Limpa a tela do terminal. |
+| `/clear-history` | Limpa o histórico da conversa. |
 | `/exit` | Encerra a aplicação. |
 
 ## 🛠️ Tecnologias utilizadas
